@@ -1,0 +1,135 @@
+.pagina{
+    display: flex;
+    flex-direction: column;
+    font-family: Roboto,sans-serif;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    background-color: #1f2937;
+    color: white;
+    padding-left: 100px;
+    padding-right: 100px;
+    font-weight: 900;
+    max-height: 70px;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+ul{
+    list-style: none;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: auto;
+    font-weight: 100;
+    gap: 16px
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.l1{
+    display:flex;
+    flex-direction: row;
+    background-color: #1f2937;
+    color: white;
+    padding-left:100px;
+    padding-right:100px;
+    padding-bottom: 50px;
+    justify-content: center;
+}
+
+.b1{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    max-width: 400px;
+    padding-right: 20px;
+    margin-top: -20px;
+    margin-bottom: 20px;
+
+}
+
+img{
+    margin-left:auto;
+}
+
+.l2{
+    padding-left:150px;
+    padding-right:150px;
+    padding-bottom: 50px;
+}
+
+
+.b2{
+    text-align: center;
+}
+.boxes{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.box{
+    border: 1px solid blue;
+    height:120px;
+    width:120px;
+    display: flex;
+    flex-direction: column;
+    border-radius:10px;
+}
+
+.facts{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.fact{
+    width: 120px;
+    text-align: center;
+}
+
+.l3{
+    padding-top: 50px;
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-bottom: 50px;
+    background-color: lightgray;
+}
+
+.p2{
+    padding-top: 10px;
+    text-align: right;
+    font-weight: bold;
+}
+
+.l4{
+    background-color: rgb(57, 57, 255);
+    color: white;
+    border-radius: 5px;
+    height: 100px;
+    width: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+}
+
+.mos{
+    font-style: italic;
+    font-size: small;
+}
+
+.but{
+    font-weight: bold;
+    border: 1px solid white;
+    padding:5px;
+    border-radius: 5px;
+}
